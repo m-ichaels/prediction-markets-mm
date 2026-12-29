@@ -1,6 +1,6 @@
 """Run the analyses and write results/.
 
-    python -m pmm.run calibration    # resolved markets  -> results/calibration.json, results/reliability.csv
+    python -m pmm.run calibration    # resolved markets  -> results/calibration.json, reliability_1d.csv
     python -m pmm.run tape           # recorded tape     -> results/tape.json and tables
     python -m pmm.run figures        # results/figures/*.png
 """

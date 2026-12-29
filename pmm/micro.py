@@ -68,10 +68,11 @@ def coherence(tape: Tape, mk: pd.DataFrame, t0: int, t1: int, tops: dict | None 
               ) -> tuple[pd.DataFrame, pd.DataFrame]:
     """For each complete neg-risk event: the sum of the YES asks and of the YES bids over time.
 
-    Buying every outcome's YES at the asks pays exactly 1 at resolution, so sum(asks) < 1 is a riskless profit of
-    1 - sum(asks) per set; buying every NO (the mirror of selling every YES at the bids) pays N - 1, so sum(bids) > 1 is
-    a profit of sum(bids) - 1. Net means after each leg's taker fee. Episodes are the stretches over which the net edge
-    stays positive; the size is the smallest quantity shown at the best price across the legs."""
+    If the listed outcomes cover every result, buying every outcome's YES at the asks pays exactly 1 at resolution, so
+    sum(asks) < 1 is a riskless profit of 1 - sum(asks) per set; buying every NO (the mirror of selling every YES at the
+    bids) pays N - 1, so sum(bids) > 1 is a profit of sum(bids) - 1. Net means after each leg's taker fee. Episodes are
+    the stretches over which an edge stays positive (gross and net each, so one gross episode can hold several net
+    ones); the size is the smallest quantity shown at the best price across the legs."""
     ev_rows, episodes = [], []
     for eid, g in mk[mk.group == "negrisk_event"].groupby("event_id"):
         legs = []
