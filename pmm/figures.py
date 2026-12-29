@@ -99,19 +99,23 @@ def tape_fig():
     xs = np.logspace(np.log10(sp.volume_24h.min()), np.log10(sp.volume_24h.max()), 50)
     mdays = np.log10(sp.days_to_end[sp.days_to_end > 0].median())
     ys = 10 ** (reg["const"][0] + reg["log_volume_24h"][0] * np.log10(xs) + reg["log_days_to_end"][0] * mdays)
-    a1.plot(xs, 100 * ys, color=ORANGE, lw=2)
+    a1.plot(xs, 100 * ys, color=INK, lw=1.6, ls="--")
 
     mo = tape["markouts"]["all"]
-    hz = [("at the print", "maker_spread"), ("1 s", "mo_1s"), ("10 s", "mo_10s"), ("60 s", "mo_60s"),
-          ("300 s", "mo_300s")]
-    vals = [(lab, mo[k]) for lab, k in hz if mo.get(k)]
-    x = np.arange(len(vals))
+    qs = tape["quoter"]["skewed"]
+    hz = [("at the fill", "maker_spread", "spread"), ("1 s", "mo_1s", "mo_1s"), ("10 s", "mo_10s", "mo_10s"),
+          ("60 s", "mo_60s", "mo_60s"), ("300 s", "mo_300s", "mo_300s")]
+    x = np.arange(len(hz))
     a2.axhline(0, color=INK2, lw=1)
-    a2.errorbar(x, [v[1][0] for v in vals], yerr=[[v[1][0] - v[1][1] for v in vals], [v[1][2] - v[1][0] for v in vals]],
-                fmt="o-", color=BLUE, ms=5, lw=1.6)
-    a2.set_xticks(x, [v[0] for v in vals])
-    a2.set_ylabel("maker P&L per share (cents)")
-    a2.set_title(f"Mark-outs of {mo['prints']:,} prints, passive side")
+    for src, keys, col, lab, dx in ((mo, [h[1] for h in hz], BLUE, f"every print ({mo['prints']:,})", -0.06),
+                                    (qs, [h[2] for h in hz], ORANGE, f"the quoter's fills ({qs['fills']:,})", 0.06)):
+        v = [src.get(k) for k in keys]
+        a2.errorbar(x + dx, [z[0] for z in v], yerr=[[z[0] - z[1] for z in v], [z[2] - z[0] for z in v]],
+                    fmt="o-", color=col, ms=5, lw=1.6, label=lab)
+    a2.set_xticks(x, [h[0] for h in hz])
+    a2.set_ylabel("passive side's P&L per share (cents)")
+    a2.set_title("Mark-outs from the passive side")
+    a2.legend(loc="lower left", fontsize=8)
 
     q = tape["quoter"]
     names = [("skewed", "inventory skew"), ("no_skew", "no skew")]

@@ -25,9 +25,11 @@ def boot_ci(stat, clusters, n_boot: int = 2000, seed: int = 0, level: float = 0.
     n = len(np.asarray(clusters))
     est = stat(np.ones(n))
     draws = np.array([stat(w) for w in cluster_weights(clusters, n_boot, seed)], dtype=float)
-    draws = draws[np.isfinite(draws)] if draws.ndim == 1 else draws
-    lo, hi = np.nanpercentile(draws, [50 * (1 - level), 50 * (1 + level)], axis=0)
-    return est, lo, hi
+    draws = draws[np.isfinite(draws)]
+    if draws.size == 0:
+        return est, float("nan"), float("nan")
+    lo, hi = np.percentile(draws, [50 * (1 - level), 50 * (1 + level)])
+    return est, float(lo), float(hi)
 
 
 def wmean(x, w):

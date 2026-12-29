@@ -157,7 +157,7 @@ def run_tape(tape_dir: Path, n_boot: int, kalshi_dir: Path | None = None) -> dic
             stream = merge(ev_y, tr_y[["t_ms", "price", "size", "side"]].itertuples(index=False, name=None))
             res = simulate(stream, Params(tick=r.tick, **prm))
             top = tops[r.yes]
-            tm = (0.5 * (top.bid + top.ask)).values
+            tm = (0.5 * (top.bid + top.ask)).ffill().values   # a one-sided book keeps the last two-sided mid
             o, f = evaluate(res, top.t_ms.values, tm, t1, settle=settle.get(r.condition_id))
             o.update({"condition_id": r.condition_id, "group": r.group, "category": r.category,
                       "resolved": r.condition_id in settle})

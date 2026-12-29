@@ -32,7 +32,9 @@ def sha256(p: Path) -> str:
 def main():
     lines = ["# Data provenance", "",
              "Every request was spaced at least one second from the previous request to the same host and logged with "
-             "its HTTP status and the server's Date header. No key, login or paid source was used.", "",
+             "its HTTP status and the server's Date header. No key, login, or paid source was used. Gamma answers from a "
+             "cache of up to five minutes (`Cache-Control: public, max-age=300`), so its Date header can be up to five "
+             "minutes older than the request.", "",
              "| log | what | host | requests | non-200 | first server date | last server date |", "|---|---|---|---|---|---|---|"]
     for log, what in LOGS.items():
         p = Path(log)

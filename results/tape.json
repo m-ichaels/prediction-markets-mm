@@ -1,0 +1,705 @@
+{
+ "files": [
+  "20261229T01.tsv.gz",
+  "20261229T02.tsv.gz",
+  "20261229T03.tsv.gz"
+ ],
+ "selected_at_utc": "2026-12-29T01:16:51.803433+00:00",
+ "start_utc": "2026-12-29T01:17:58.385000+00:00",
+ "end_utc": "2026-12-29T03:37:01.604000+00:00",
+ "hours": 2.3175608333333333,
+ "markets": 354,
+ "markets_by_group": {
+  "negrisk_event": 157,
+  "cross_section": 150,
+  "top_volume": 40,
+  "sports_game": 7
+ },
+ "messages": 2220753,
+ "disconnects": 2,
+ "tokens": 708,
+ "prints": 6761,
+ "prints_usd": 1010600.6546462831,
+ "fee_bps_values": {
+  "0.0": 6761
+ },
+ "checks": {
+  "mirror_samples": 2170372,
+  "mirror_mismatch": 0,
+  "tx_on_both_tokens": 1,
+  "rebuilt_best_vs_feed": {
+   "checked": 4003030,
+   "mismatch": 2
+  }
+ },
+ "resolved_markets": 2,
+ "spreads": {
+  "markets": 310,
+  "regression_markets": 163,
+  "log_spread": {
+   "const": [
+    -0.8942,
+    0.217
+   ],
+   "log_volume_24h": [
+    -0.2077,
+    0.0562
+   ],
+   "log_days_to_end": [
+    -0.0745,
+    0.0312
+   ],
+   "r2": 0.195
+  },
+  "log_depth": {
+   "const": [
+    0.0141,
+    0.7898
+   ],
+   "log_volume_24h": [
+    0.8776,
+    0.1877
+   ],
+   "log_days_to_end": [
+    0.0362,
+    0.1107
+   ],
+   "r2": 0.2197
+  },
+  "by_volume_tercile": {
+   "low": {
+    "markets": 55,
+    "median_spread_cents": 2.88,
+    "median_depth_usd": 521.0,
+    "median_volume_24h": 1121.0
+   },
+   "mid": {
+    "markets": 54,
+    "median_spread_cents": 2.0,
+    "median_depth_usd": 1196.0,
+    "median_volume_24h": 2955.0
+   },
+   "high": {
+    "markets": 54,
+    "median_spread_cents": 1.0,
+    "median_depth_usd": 13351.0,
+    "median_volume_24h": 18250.0
+   }
+  },
+  "median_spread_cents_all": 1.84,
+  "share_one_tick": 0.405
+ },
+ "coherence": {
+  "events": 20,
+  "outcomes_median": 6.0,
+  "outcomes_min": 5,
+  "outcomes_max": 29,
+  "hours_per_event": 2.31,
+  "events_all_bids": 13,
+  "sum_ask_mean": 1.06009,
+  "sum_bid_mean": 0.95376,
+  "sum_mid_mean": 0.99495,
+  "events_with_fees": 19,
+  "buy_gross_time_share": 0.0347,
+  "buy_gross_episodes": 52,
+  "buy_gross_events_with_any": 4,
+  "buy_gross_duration_s_median": 2.42,
+  "buy_gross_duration_s_p90": 244.89,
+  "buy_gross_duration_s_max": 2663.2,
+  "buy_gross_edge_cents_median": 0.1,
+  "buy_gross_edge_cents_max": 1.3,
+  "buy_gross_usd_max": 1.5,
+  "buy_gross_usd_total": 6.75,
+  "sell_gross_time_share": 0.00019,
+  "sell_gross_episodes": 1,
+  "sell_gross_events_with_any": 1,
+  "sell_gross_duration_s_median": 20.54,
+  "sell_gross_duration_s_p90": 20.54,
+  "sell_gross_duration_s_max": 20.5,
+  "sell_gross_edge_cents_median": 0.1,
+  "sell_gross_edge_cents_max": 0.1,
+  "sell_gross_usd_max": 0.01,
+  "sell_gross_usd_total": 0.01,
+  "buy_net_time_share": 0.00816,
+  "buy_net_episodes": 23,
+  "buy_net_events_with_any": 3,
+  "buy_net_duration_s_median": 24.45,
+  "buy_net_duration_s_p90": 158.05,
+  "buy_net_duration_s_max": 301.6,
+  "buy_net_edge_cents_median": 0.368,
+  "buy_net_edge_cents_max": 0.853,
+  "buy_net_usd_max": 1.4,
+  "buy_net_usd_total": 5.29,
+  "sell_net_time_share": 0.0,
+  "sell_net_episodes": 0,
+  "sell_net_events_with_any": 0
+ },
+ "cross_venue": {
+  "rows": 16500,
+  "outcomes": 15,
+  "polls_per_outcome": 1100,
+  "rows_two_sided": 11000,
+  "mean_abs_mid_diff_cents": 1.296,
+  "per_outcome": {
+   "KXFEDDECISION-27APR|C25": {
+    "polls": 1100,
+    "poly_mid": 0.065,
+    "kalshi_mid": 0.075,
+    "mean_mid_diff_cents": -1.0,
+    "poly_spread_cents": 1.0,
+    "kalshi_spread_cents": 1.0
+   },
+   "KXFEDDECISION-27APR|C26": {
+    "polls": 1100,
+    "poly_mid": 0.015,
+    "kalshi_mid": 0.015,
+    "mean_mid_diff_cents": 0.0,
+    "poly_spread_cents": 0.2,
+    "kalshi_spread_cents": 1.0
+   },
+   "KXFEDDECISION-27APR|H0": {
+    "polls": 1100,
+    "poly_mid": 0.585,
+    "kalshi_mid": 0.6,
+    "mean_mid_diff_cents": -1.5,
+    "poly_spread_cents": 1.0,
+    "kalshi_spread_cents": 2.0
+   },
+   "KXFEDDECISION-27APR|H25": {
+    "polls": 1100,
+    "poly_mid": 0.315,
+    "kalshi_mid": 0.295,
+    "mean_mid_diff_cents": 2.0,
+    "poly_spread_cents": 1.0,
+    "kalshi_spread_cents": 1.0
+   },
+   "KXFEDDECISION-27JAN|H0": {
+    "polls": 1100,
+    "poly_mid": 0.115,
+    "kalshi_mid": 0.105,
+    "mean_mid_diff_cents": 1.0,
+    "poly_spread_cents": 1.0,
+    "kalshi_spread_cents": 1.0
+   },
+   "KXFEDDECISION-27JAN|H25": {
+    "polls": 1100,
+    "poly_mid": 0.865,
+    "kalshi_mid": 0.885,
+    "mean_mid_diff_cents": -2.0,
+    "poly_spread_cents": 1.0,
+    "kalshi_spread_cents": 1.0
+   },
+   "KXFEDDECISION-27JAN|H26": {
+    "polls": 1100,
+    "poly_mid": 0.0065,
+    "kalshi_mid": 0.015,
+    "mean_mid_diff_cents": -0.85,
+    "poly_spread_cents": 0.1,
+    "kalshi_spread_cents": 1.0
+   },
+   "KXFEDDECISION-27MAR|C25": {
+    "polls": 1100,
+    "poly_mid": 0.0339,
+    "kalshi_mid": 0.045,
+    "mean_mid_diff_cents": -1.106,
+    "poly_spread_cents": 0.212,
+    "kalshi_spread_cents": 1.0
+   },
+   "KXFEDDECISION-27MAR|H0": {
+    "polls": 1100,
+    "poly_mid": 0.33,
+    "kalshi_mid": 0.355,
+    "mean_mid_diff_cents": -2.5,
+    "poly_spread_cents": 2.0,
+    "kalshi_spread_cents": 1.0
+   },
+   "KXFEDDECISION-27MAR|H25": {
+    "polls": 1100,
+    "poly_mid": 0.625,
+    "kalshi_mid": 0.615,
+    "mean_mid_diff_cents": 1.0,
+    "poly_spread_cents": 1.0,
+    "kalshi_spread_cents": 1.0
+   }
+  },
+  "gross_pk_share": 0.26667,
+  "net_pk_share": 0.2,
+  "gross_pk_max_cents": 1.0,
+  "net_pk_max_cents": 0.224,
+  "net_pk_polls": 3300,
+  "net_pk_outcomes": 3,
+  "net_pk_share_within_min": 1.0,
+  "net_pk_usd_at_best": 217.7,
+  "net_pk_annual_max_pct": 2.73,
+  "net_pk_annual_median_pct": 1.81,
+  "gross_kp_share": 0.06667,
+  "net_kp_share": 0.0,
+  "gross_kp_max_cents": 1.0,
+  "net_kp_max_cents": -0.079,
+  "net_kp_polls": 0,
+  "net_kp_outcomes": 0,
+  "net_kp_usd_at_best": 0.0,
+  "net_kp_annual_max_pct": null,
+  "net_kp_annual_median_pct": null
+ },
+ "markouts": {
+  "all": {
+   "prints": 6734,
+   "markets": 130,
+   "shares": 2506754.0,
+   "maker_spread": [
+    0.497,
+    0.391,
+    0.584
+   ],
+   "mo_1s": [
+    0.335,
+    0.12,
+    0.447
+   ],
+   "mo_10s": [
+    0.295,
+    0.044,
+    0.436
+   ],
+   "mo_60s": [
+    0.214,
+    -0.145,
+    0.42
+   ],
+   "mo_300s": [
+    0.184,
+    -0.516,
+    0.78
+   ],
+   "mo_settle": null,
+   "prints_settled": 0
+  },
+  "group:cross_section": {
+   "prints": 1499,
+   "markets": 54,
+   "shares": 85984.0,
+   "maker_spread": [
+    0.772,
+    0.559,
+    0.977
+   ],
+   "mo_1s": [
+    0.271,
+    0.213,
+    0.437
+   ],
+   "mo_10s": [
+    0.056,
+    -0.054,
+    0.343
+   ],
+   "mo_60s": [
+    0.022,
+    -0.053,
+    0.17
+   ],
+   "mo_300s": [
+    -0.528,
+    -0.859,
+    0.127
+   ],
+   "mo_settle": null,
+   "prints_settled": 0
+  },
+  "group:negrisk_event": {
+   "prints": 246,
+   "markets": 31,
+   "shares": 35722.0,
+   "maker_spread": [
+    0.754,
+    0.338,
+    1.172
+   ],
+   "mo_1s": [
+    -0.42,
+    -1.037,
+    0.179
+   ],
+   "mo_10s": [
+    -0.783,
+    -1.745,
+    0.257
+   ],
+   "mo_60s": [
+    -1.21,
+    -2.492,
+    0.209
+   ],
+   "mo_300s": [
+    -1.795,
+    -3.145,
+    0.137
+   ],
+   "mo_settle": null,
+   "prints_settled": 0
+  },
+  "group:sports_game": {
+   "prints": 3407,
+   "markets": 7,
+   "shares": 1866658.0,
+   "maker_spread": [
+    0.528,
+    0.5,
+    0.776
+   ],
+   "mo_1s": [
+    0.408,
+    0.22,
+    0.497
+   ],
+   "mo_10s": [
+    0.377,
+    0.109,
+    0.498
+   ],
+   "mo_60s": [
+    0.28,
+    -0.176,
+    0.498
+   ],
+   "mo_300s": [
+    0.273,
+    -0.746,
+    3.536
+   ],
+   "mo_settle": null,
+   "prints_settled": 0
+  },
+  "group:top_volume": {
+   "prints": 1582,
+   "markets": 38,
+   "shares": 518391.0,
+   "maker_spread": [
+    0.322,
+    0.252,
+    0.513
+   ],
+   "mo_1s": [
+    0.131,
+    0.096,
+    0.226
+   ],
+   "mo_10s": [
+    0.109,
+    0.013,
+    0.185
+   ],
+   "mo_60s": [
+    0.109,
+    -0.025,
+    0.182
+   ],
+   "mo_300s": [
+    0.099,
+    0.008,
+    0.215
+   ],
+   "mo_settle": null,
+   "prints_settled": 0
+  },
+  "category:Crypto": {
+   "prints": 467,
+   "markets": 12,
+   "shares": 61444.0,
+   "maker_spread": [
+    0.338,
+    0.198,
+    0.504
+   ],
+   "mo_1s": [
+    0.227,
+    0.111,
+    0.345
+   ],
+   "mo_10s": [
+    0.204,
+    0.078,
+    0.338
+   ],
+   "mo_60s": [
+    0.173,
+    0.022,
+    0.319
+   ],
+   "mo_300s": [
+    0.168,
+    0.003,
+    0.339
+   ],
+   "mo_settle": null,
+   "prints_settled": 0
+  },
+  "category:Culture & other": {
+   "prints": 425,
+   "markets": 21,
+   "shares": 39249.0,
+   "maker_spread": [
+    0.651,
+    0.146,
+    1.438
+   ],
+   "mo_1s": [
+    0.186,
+    -0.371,
+    0.486
+   ],
+   "mo_10s": [
+    0.096,
+    -0.405,
+    0.3
+   ],
+   "mo_60s": [
+    -0.002,
+    -0.809,
+    0.221
+   ],
+   "mo_300s": [
+    0.133,
+    -1.217,
+    0.625
+   ],
+   "mo_settle": null,
+   "prints_settled": 0
+  },
+  "category:Economics & finance": {
+   "prints": 258,
+   "markets": 26,
+   "shares": 33251.0,
+   "maker_spread": [
+    0.932,
+    0.454,
+    1.467
+   ],
+   "mo_1s": [
+    -0.289,
+    -1.041,
+    0.433
+   ],
+   "mo_10s": [
+    -0.748,
+    -1.87,
+    0.451
+   ],
+   "mo_60s": [
+    -1.205,
+    -2.623,
+    0.32
+   ],
+   "mo_300s": [
+    -1.811,
+    -3.285,
+    0.236
+   ],
+   "mo_settle": null,
+   "prints_settled": 0
+  },
+  "category:Politics": {
+   "prints": 1342,
+   "markets": 46,
+   "shares": 448662.0,
+   "maker_spread": [
+    0.31,
+    0.254,
+    0.522
+   ],
+   "mo_1s": [
+    0.117,
+    0.087,
+    0.221
+   ],
+   "mo_10s": [
+    0.095,
+    -0.041,
+    0.171
+   ],
+   "mo_60s": [
+    0.092,
+    -0.104,
+    0.156
+   ],
+   "mo_300s": [
+    0.06,
+    -0.086,
+    0.121
+   ],
+   "mo_settle": null,
+   "prints_settled": 0
+  },
+  "category:Sports": {
+   "prints": 4242,
+   "markets": 25,
+   "shares": 1924148.0,
+   "maker_spread": [
+    0.535,
+    0.504,
+    0.786
+   ],
+   "mo_1s": [
+    0.402,
+    0.217,
+    0.492
+   ],
+   "mo_10s": [
+    0.365,
+    0.085,
+    0.493
+   ],
+   "mo_60s": [
+    0.273,
+    -0.168,
+    0.49
+   ],
+   "mo_300s": [
+    0.244,
+    -0.782,
+    2.648
+   ],
+   "mo_settle": null,
+   "prints_settled": 0
+  }
+ },
+ "quoter": {
+  "skewed": {
+   "markets": 354,
+   "markets_with_fills": 69,
+   "fills": 959,
+   "shares": 29079.0,
+   "pnl_mid_usd": -136.69,
+   "fills_per_market_hour": 1.1689,
+   "spread": [
+    0.484,
+    0.297,
+    0.712
+   ],
+   "mo_1s": [
+    -0.302,
+    -0.536,
+    -0.132
+   ],
+   "mo_10s": [
+    -0.417,
+    -0.717,
+    -0.186
+   ],
+   "mo_60s": [
+    -0.406,
+    -0.68,
+    -0.21
+   ],
+   "mo_300s": [
+    -0.443,
+    -0.815,
+    -0.167
+   ],
+   "pnl_per_share_cents": [
+    -0.47,
+    -0.907,
+    -0.104
+   ],
+   "markets_positive": 32,
+   "markets_negative": 35,
+   "resolved_markets_with_fills": 0,
+   "by_group": {
+    "cross_section": {
+     "markets": 150,
+     "fills": 241,
+     "shares": 5388.0,
+     "pnl_mid_usd": -18.29
+    },
+    "negrisk_event": {
+     "markets": 157,
+     "fills": 57,
+     "shares": 2062.0,
+     "pnl_mid_usd": -34.29
+    },
+    "sports_game": {
+     "markets": 7,
+     "fills": 372,
+     "shares": 10028.0,
+     "pnl_mid_usd": -63.9
+    },
+    "top_volume": {
+     "markets": 40,
+     "fills": 289,
+     "shares": 11601.0,
+     "pnl_mid_usd": -20.21
+    }
+   },
+   "max_inventory_shares": 252.0
+  },
+  "no_skew": {
+   "markets": 354,
+   "markets_with_fills": 69,
+   "fills": 1283,
+   "shares": 41456.0,
+   "pnl_mid_usd": -395.34,
+   "fills_per_market_hour": 1.5638,
+   "spread": [
+    0.465,
+    0.3,
+    0.685
+   ],
+   "mo_1s": [
+    -0.209,
+    -0.381,
+    -0.073
+   ],
+   "mo_10s": [
+    -0.344,
+    -0.61,
+    -0.139
+   ],
+   "mo_60s": [
+    -0.394,
+    -0.659,
+    -0.11
+   ],
+   "mo_300s": [
+    -0.236,
+    -0.593,
+    0.19
+   ],
+   "pnl_per_share_cents": [
+    -0.954,
+    -2.444,
+    0.069
+   ],
+   "markets_positive": 34,
+   "markets_negative": 34,
+   "resolved_markets_with_fills": 0,
+   "by_group": {
+    "cross_section": {
+     "markets": 150,
+     "fills": 347,
+     "shares": 8044.0,
+     "pnl_mid_usd": -277.91
+    },
+    "negrisk_event": {
+     "markets": 157,
+     "fills": 67,
+     "shares": 2373.0,
+     "pnl_mid_usd": -27.3
+    },
+    "sports_game": {
+     "markets": 7,
+     "fills": 522,
+     "shares": 15705.0,
+     "pnl_mid_usd": -69.15
+    },
+    "top_volume": {
+     "markets": 40,
+     "fills": 347,
+     "shares": 15334.0,
+     "pnl_mid_usd": -20.99
+    }
+   },
+   "max_inventory_shares": 597.0
+  }
+ }
+}

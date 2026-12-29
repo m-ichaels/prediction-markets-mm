@@ -50,7 +50,7 @@ def get_json(url: str, params: dict | None = None, prov: Provenance | None = Non
             time.sleep(2.0 * (attempt + 1))
             continue
         if prov:
-            prov.write({"url": full, "status": r.status_code, "date": r.headers.get("Date"),
+            prov.write({"url": full, "status": r.status_code, "date": r.headers.get("Date"), "age": r.headers.get("Age"),
                         "bytes": len(r.content), "attempt": attempt})
         if r.status_code == 429 or r.status_code >= 500:
             time.sleep(float(r.headers.get("Retry-After", 2.0 * (attempt + 1))))

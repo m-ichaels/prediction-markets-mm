@@ -154,6 +154,10 @@ def summary(cmp: pd.DataFrame) -> dict:
         out[f"net_{k}_max_cents"] = round(float(100 * n.max()), 3) if n.notna().any() else None
         pos = cmp[n > 1e-9]
         out[f"net_{k}_polls"] = int(len(pos))
+        out[f"net_{k}_outcomes"] = int(pos.groupby(["event", "outcome"]).ngroups) if len(pos) else 0
+        if len(pos):  # share of each such outcome's polls on which the edge was there
+            per = cmp.groupby(["event", "outcome"])[f"net_{k}"].apply(lambda x: float((x > 1e-9).mean()))
+            out[f"net_{k}_share_within_min"] = round(float(per[per > 0].min()), 4)
         out[f"net_{k}_usd_at_best"] = round(float((pos[f"net_{k}"] * pos[f"size_{k}"]).max()), 2) if len(pos) else 0.0
         out[f"net_{k}_annual_max_pct"] = round(float(100 * pos[f"ann_{k}"].max()), 2) if len(pos) else None
         out[f"net_{k}_annual_median_pct"] = round(float(100 * pos[f"ann_{k}"].median()), 2) if len(pos) else None

@@ -1,0 +1,21 @@
+event_id,title,category,outcomes,hours,hours_all_asks,hours_all_bids,sum_ask,sum_bid,sum_mid,fee_rate_max,buy_gross_time_share,sell_gross_time_share,buy_net_time_share,sell_net_time_share
+1202280,Which of these people will be impeached first by the end of 2027?,Politics,9,2.31611,2.31611,2.31611,1.12501,0.90280,1.01391,0.01000,0.00000,0.00000,0.00000,0.00000
+1226870,How many Tesla deliveries in Q4 2026?,Economics & finance,9,2.31646,2.31646,0.00000,1.11677,,,0.05000,0.00000,,0.00000,
+1261650,GTA VI on PC in what month?,Sports,5,2.31755,2.31755,2.31755,1.02303,0.97620,0.99962,0.01000,0.00000,0.00000,0.00000,0.00000
+1267895,Fed Decision in March?,Economics & finance,5,2.30441,2.30441,2.30441,1.02800,0.99114,1.00957,0.01000,0.00000,0.00248,0.00000,0.00000
+1273034,Fed Decision in April?,Economics & finance,5,2.29742,2.29742,2.29742,1.01400,0.97511,0.99455,0.01000,0.00000,0.00000,0.00000,0.00000
+1280306,Bank of Japan Decision in January?,Economics & finance,5,2.31481,2.31481,0.00000,1.05597,,,0.01000,0.00000,,0.00000,
+1280521,ECB Interest Rates: February 2027,Economics & finance,5,2.29656,2.29656,2.29656,1.02408,0.99000,1.00704,0.01000,0.00000,0.00000,0.00000,0.00000
+1280565,Central Bank of Chile Decision in March?,Economics & finance,5,2.31720,2.31720,2.31720,1.04675,0.93242,0.98959,0.01000,0.00000,0.00000,0.00000,0.00000
+1373252,Where will the next Russia-Ukraine senior diplomatic meeting take place?,Politics,29,2.31749,2.31749,0.00000,1.37375,,,0.00000,0.00000,,0.00000,
+1405228,Germany GDP growth in Q4 2026?,Economics & finance,6,2.31589,2.31589,2.31589,1.05528,0.93668,0.99598,0.01000,0.00000,0.00000,0.00000,0.00000
+1412255,"Canadian unwrought aluminum duty rate on December 31, 2027?",Economics & finance,6,2.31328,2.31328,2.31328,1.07414,0.89169,0.98291,0.01000,0.00000,0.00000,0.00000,0.00000
+1464215,"When will ""Avengers: Doomsday"" reach $1B domestic box office?",Culture & other,5,2.31357,2.31357,2.31357,1.02616,0.99378,1.00997,0.01000,0.00000,0.00000,0.00000,0.00000
+1491200,"""Dune: Part Three"" total domestic gross by January 31?",Culture & other,9,2.31755,2.31755,0.00000,1.16082,,,0.01000,0.00000,,0.00000,
+150178,China Annual Inflation 2026,Economics & finance,9,2.31294,2.31294,0.00000,1.00389,,,0.01000,0.65963,,0.14370,
+200252,OpenAI IPO Closing Market Cap,Economics & finance,7,2.31716,2.31716,2.31716,1.00121,0.94576,0.97349,0.05000,0.01309,0.00000,0.00000,0.00000
+507875,What will OpenAI's IPO valuation be?,Economics & finance,8,2.30753,2.30753,2.30753,1.03422,0.94134,0.98778,0.05000,0.00000,0.00000,0.00000,0.00000
+51456,How many Fed rate cuts in 2026?,Economics & finance,13,2.16554,2.16554,0.00000,1.01300,,,0.01000,0.00000,,0.00000,
+770451,Fed Decision in January?,Economics & finance,5,2.31128,2.31128,2.31128,1.00600,0.98300,0.99450,0.01000,0.00000,0.00000,0.00000,0.00000
+79905,Where will 2026 rank among the hottest years on record?,Culture & other,6,2.31655,2.31655,0.00000,1.00366,,,0.01000,0.01530,,0.01530,
+961373,USD x Iranian rials End of December?,Economics & finance,6,2.31121,2.31121,2.31121,1.01149,0.93960,0.97554,0.01000,0.00359,0.00000,0.00359,0.00000

@@ -91,7 +91,7 @@ def values() -> dict:
 
     # tape
     t = tape
-    v["tape_hours"] = f"{t['hours']:.2f}"
+    v["tape_hours"] = f"{t['hours']:.1f}"
     v["tape_start"] = t["start_utc"][:16].replace("T", " ")
     v["tape_end"] = t["end_utc"][11:16]
     v["tape_markets"] = f"{t['markets']:,}"
@@ -132,6 +132,7 @@ def values() -> dict:
     for k, x in co.items():
         v[f"co_{k}"] = x
     v["co_sum_ask"] = f"{co['sum_ask_mean']:.3f}"
+    v["co_events_all_bids"] = f"{co['events_all_bids']}"
     v["co_sum_bid"] = f"{co['sum_bid_mean']:.3f}"
     v["co_buy_share"] = f"{100 * co['buy_gross_time_share']:.2f}"
     v["co_sell_share"] = f"{100 * co['sell_gross_time_share']:.2f}"
@@ -184,10 +185,14 @@ def values() -> dict:
             v[f"cv_net_{k}_max"] = f"{cv[f'net_{k}_max_cents']:.2f}" if cv.get(f"net_{k}_max_cents") is not None else "n/a"
             v[f"cv_net_{k}_usd"] = f"{cv[f'net_{k}_usd_at_best']:,.2f}"
             v[f"cv_net_{k}_polls"] = f"{cv[f'net_{k}_polls']:,}"
+            v[f"cv_net_{k}_outcomes"] = f"{cv.get(f'net_{k}_outcomes', 0)}"
+            w = cv.get(f"net_{k}_share_within_min")
+            v[f"cv_net_{k}_within_min"] = f"{100 * w:.0f}" if w is not None else "n/a"
             a_max, a_med = cv.get(f"net_{k}_annual_max_pct"), cv.get(f"net_{k}_annual_median_pct")
             v[f"cv_net_{k}_ann_max"] = f"{a_max:.1f}" if a_max is not None else "n/a"
             v[f"cv_net_{k}_ann_med"] = f"{a_med:.1f}" if a_med is not None else "n/a"
         per = cv["per_outcome"]
+        v["cv_two_sided_outcomes"] = len(per)
         v["cv_outcomes_net_pk"] = sum(1 for x in per.values() if x["mean_mid_diff_cents"] < 0)
         v["cv_rows_table"] = "\n".join(
             f"| {k.split('|')[0].replace('KXFEDDECISION-27', '')} {LABELS.get(k.split('|')[1], k.split('|')[1])} | "
