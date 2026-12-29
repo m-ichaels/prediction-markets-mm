@@ -225,7 +225,7 @@ def histories(out: Path, per_category: int, per_event: int, seed: int, max_minut
                 got.add(json.loads(line)["market_id"])
             except (ValueError, KeyError):
                 continue
-    df[df.market_id.isin(got)].to_csv(out / "markets.csv.gz", index=False)
+    df[df.market_id.isin(got)].to_csv(out / "markets.csv.gz", index=False, compression={"method": "gzip", "mtime": 0})
     meta_path = out / "universe_meta.json"
     meta = json.loads(meta_path.read_text(encoding="utf-8"))
     meta["by_category"] = {k: int(v) for k, v in df.groupby("category").size().items()}

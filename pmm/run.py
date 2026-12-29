@@ -21,6 +21,7 @@ from .stats import boot_ci, wmean
 from .tape import checks, load as load_tape, top_series, yes_space_trades
 
 RES = Path("results")
+GZ = {"method": "gzip", "mtime": 0}   # byte-identical output for identical content
 
 
 def _r(x, k=4):
@@ -62,7 +63,7 @@ def run_calibration(resolved: Path, n_boot: int) -> dict:
     rel = pd.concat(rel, ignore_index=True)
     RES.mkdir(exist_ok=True)
     rel.to_csv(RES / "reliability_1d.csv", index=False, float_format="%.4f")
-    panel.to_csv(RES / "calibration_panel.csv.gz", index=False, float_format="%.5f")
+    panel.to_csv(RES / "calibration_panel.csv.gz", index=False, float_format="%.5f", compression=GZ)
     (RES / "calibration.json").write_text(json.dumps(out, indent=1), encoding="utf-8")
     return out
 
@@ -135,12 +136,12 @@ def run_tape(tape_dir: Path, n_boot: int, kalshi_dir: Path | None = None) -> dic
     kp = Path(kalshi_dir) / "polls.jsonl.gz" if kalshi_dir else None
     if kp is not None and kp.exists():
         cv = kalshi.compare(kalshi.load_polls(kp), tops, mk, t0, t1)
-        cv.to_csv(RES / "cross_venue.csv.gz", index=False, float_format="%.5f")
+        cv.to_csv(RES / "cross_venue.csv.gz", index=False, float_format="%.5f", compression=GZ)
         out["cross_venue"] = kalshi.summary(cv)
 
     # mark-outs of every print
     mo = micro.trade_markouts(tape, mk, t0, t1, settle=settle, tops=tops)
-    mo.to_csv(RES / "markouts.csv.gz", index=False, float_format="%.5f")
+    mo.to_csv(RES / "markouts.csv.gz", index=False, float_format="%.5f", compression=GZ)
     out["markouts"] = markout_summary(mo, n_boot)
 
     # passive quoter
