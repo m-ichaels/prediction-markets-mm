@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+# raw recordings and the full market universe are rebuilt by the scripts
+data/raw/**/*.tsv.gz
+data/resolved/universe.csv.gz
+data/resolved/universe_parts.jsonl
+data/*_stdout.txt
+data/*_stderr.txt

@@ -1,0 +1,18 @@
+{
+ "downloaded_utc": "2026-12-29T01:50:42.448001+00:00",
+ "start": "2025-01-01",
+ "end": "2026-12-20",
+ "min_event_volume": 100000,
+ "min_market_volume": 10000,
+ "events": 86496,
+ "markets": 266852,
+ "source": "https://gamma-api.polymarket.com/events (closed=true, 4-day windows on endDate)",
+ "by_category": {
+  "Crypto": 56539,
+  "Culture & other": 23609,
+  "Economics & finance": 6006,
+  "Politics": 18699,
+  "Sports": 161999
+ },
+ "sampled_markets": 3000
+}
