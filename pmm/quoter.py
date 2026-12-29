@@ -21,7 +21,7 @@ from dataclasses import dataclass, field
 
 import numpy as np
 
-from .tape import LEVEL, SNAP, TRADE, Book
+from .tape import SNAP, TRADE, Book
 
 
 @dataclass

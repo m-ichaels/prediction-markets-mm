@@ -2,9 +2,8 @@ import gzip
 import json
 
 import numpy as np
-import pandas as pd
 
-from pmm.tape import LEVEL, SNAP, TRADE, Book, checks, depth_samples, iter_messages, load, top_series, yes_space_trades
+from pmm.tape import LEVEL, SNAP, Book, checks, depth_samples, iter_messages, load, top_series, yes_space_trades
 
 
 def _write(path, msgs, truncate=False):
